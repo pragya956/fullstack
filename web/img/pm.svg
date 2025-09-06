@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff2cc"/>
+      <stop offset="1" stop-color="#ffe0b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="22" fill="url(#bg)" />
+  <!-- Simplified portrait silhouette -->
+  <g transform="translate(40,60)">
+    <circle cx="160" cy="120" r="90" fill="#ffd8a6" stroke="#b57f50" stroke-width="4"/>
+    <circle cx="135" cy="105" r="10" fill="#333"/>
+    <circle cx="185" cy="105" r="10" fill="#333"/>
+    <path d="M120 150 Q160 180 200 150" fill="none" stroke="#333" stroke-width="6" stroke-linecap="round"/>
+    <path d="M70 250 q90 60 180 0 v90 H70z" fill="#d18b47" />
+    <rect x="20" y="290" width="280" height="120" rx="10" fill="#f1f1f1" stroke="#bbb"/>
+  </g>
+</svg>
